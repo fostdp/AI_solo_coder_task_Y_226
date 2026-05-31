@@ -1,0 +1,477 @@
+{
+  "18%": {
+    "baseConcentration": 0.18,
+    "depthFactors": [
+      {
+        "depth": 10,
+        "actualConcentration": 0.1836,
+        "saltEfficiency": 0.4235,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 20,
+        "actualConcentration": 0.1872,
+        "saltEfficiency": 0.4297,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 30,
+        "actualConcentration": 0.1908,
+        "saltEfficiency": 0.4358,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 40,
+        "actualConcentration": 0.1944,
+        "saltEfficiency": 0.4419,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 50,
+        "actualConcentration": 0.198,
+        "saltEfficiency": 0.4479,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 60,
+        "actualConcentration": 0.2016,
+        "saltEfficiency": 0.4538,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 70,
+        "actualConcentration": 0.2052,
+        "saltEfficiency": 0.4597,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 80,
+        "actualConcentration": 0.2088,
+        "saltEfficiency": 0.4655,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 90,
+        "actualConcentration": 0.2124,
+        "saltEfficiency": 0.4712,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 100,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 110,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 120,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 130,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 140,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 150,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      }
+    ]
+  },
+  "10%": {
+    "baseConcentration": 0.1,
+    "depthFactors": [
+      {
+        "depth": 10,
+        "actualConcentration": 0.102,
+        "saltEfficiency": 0.2636,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 20,
+        "actualConcentration": 0.104,
+        "saltEfficiency": 0.268,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 30,
+        "actualConcentration": 0.106,
+        "saltEfficiency": 0.2724,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 40,
+        "actualConcentration": 0.108,
+        "saltEfficiency": 0.2767,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 50,
+        "actualConcentration": 0.11,
+        "saltEfficiency": 0.2811,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 60,
+        "actualConcentration": 0.112,
+        "saltEfficiency": 0.2854,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 70,
+        "actualConcentration": 0.114,
+        "saltEfficiency": 0.2897,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 80,
+        "actualConcentration": 0.116,
+        "saltEfficiency": 0.2939,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 90,
+        "actualConcentration": 0.118,
+        "saltEfficiency": 0.2981,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 100,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 110,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 120,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 130,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 140,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 150,
+        "actualConcentration": 0.12,
+        "saltEfficiency": 0.3023,
+        "evaporationEnergy": 2.67
+      }
+    ]
+  },
+  "20%": {
+    "baseConcentration": 0.2,
+    "depthFactors": [
+      {
+        "depth": 10,
+        "actualConcentration": 0.204,
+        "saltEfficiency": 0.4577,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 20,
+        "actualConcentration": 0.208,
+        "saltEfficiency": 0.4642,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 30,
+        "actualConcentration": 0.212,
+        "saltEfficiency": 0.4706,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 40,
+        "actualConcentration": 0.216,
+        "saltEfficiency": 0.4769,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 50,
+        "actualConcentration": 0.22,
+        "saltEfficiency": 0.4831,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 60,
+        "actualConcentration": 0.224,
+        "saltEfficiency": 0.4893,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 70,
+        "actualConcentration": 0.228,
+        "saltEfficiency": 0.4954,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 80,
+        "actualConcentration": 0.232,
+        "saltEfficiency": 0.5014,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 90,
+        "actualConcentration": 0.236,
+        "saltEfficiency": 0.5074,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 100,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 110,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 120,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 130,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 140,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 150,
+        "actualConcentration": 0.24,
+        "saltEfficiency": 0.5132,
+        "evaporationEnergy": 2.67
+      }
+    ]
+  },
+  "5%": {
+    "baseConcentration": 0.05,
+    "depthFactors": [
+      {
+        "depth": 10,
+        "actualConcentration": 0.051,
+        "saltEfficiency": 0.1419,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 20,
+        "actualConcentration": 0.052,
+        "saltEfficiency": 0.1444,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 30,
+        "actualConcentration": 0.053,
+        "saltEfficiency": 0.147,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 40,
+        "actualConcentration": 0.054,
+        "saltEfficiency": 0.1496,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 50,
+        "actualConcentration": 0.055,
+        "saltEfficiency": 0.1521,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 60,
+        "actualConcentration": 0.056,
+        "saltEfficiency": 0.1546,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 70,
+        "actualConcentration": 0.057,
+        "saltEfficiency": 0.1572,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 80,
+        "actualConcentration": 0.058,
+        "saltEfficiency": 0.1597,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 90,
+        "actualConcentration": 0.059,
+        "saltEfficiency": 0.1622,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 100,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 110,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 120,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 130,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 140,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 150,
+        "actualConcentration": 0.06,
+        "saltEfficiency": 0.1647,
+        "evaporationEnergy": 2.67
+      }
+    ]
+  },
+  "15%": {
+    "baseConcentration": 0.15,
+    "depthFactors": [
+      {
+        "depth": 10,
+        "actualConcentration": 0.153,
+        "saltEfficiency": 0.3681,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 20,
+        "actualConcentration": 0.156,
+        "saltEfficiency": 0.3737,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 30,
+        "actualConcentration": 0.159,
+        "saltEfficiency": 0.3794,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 40,
+        "actualConcentration": 0.162,
+        "saltEfficiency": 0.3849,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 50,
+        "actualConcentration": 0.165,
+        "saltEfficiency": 0.3904,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 60,
+        "actualConcentration": 0.168,
+        "saltEfficiency": 0.3959,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 70,
+        "actualConcentration": 0.171,
+        "saltEfficiency": 0.4013,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 80,
+        "actualConcentration": 0.174,
+        "saltEfficiency": 0.4067,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 90,
+        "actualConcentration": 0.177,
+        "saltEfficiency": 0.412,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 100,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 110,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 120,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 130,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 140,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      },
+      {
+        "depth": 150,
+        "actualConcentration": 0.18,
+        "saltEfficiency": 0.4173,
+        "evaporationEnergy": 2.67
+      }
+    ]
+  }
+}

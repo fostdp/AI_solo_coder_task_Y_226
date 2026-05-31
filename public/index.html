@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古代盐井汲卤模拟系统 - 工程化版</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏔️ 古代盐井汲卤模拟系统</h1>
+            <p class="subtitle">古代盐业生产工艺模拟与优化分析平台</p>
+        </header>
+
+        <div class="main-content">
+            <div class="canvas-section">
+                <div class="canvas-container">
+                    <canvas id="simulationCanvas" width="800" height="600"></canvas>
+                </div>
+                <div class="animation-controls">
+                    <button id="startBtn" class="btn btn-primary">开始汲卤</button>
+                    <button id="stopBtn" class="btn btn-warning" disabled>停止</button>
+                    <button id="resetBtn" class="btn btn-secondary">重置</button>
+                </div>
+            </div>
+
+            <div class="control-panel">
+                <div class="panel-section">
+                    <h3>⚙️ 核心参数</h3>
+                    <div class="control-group">
+                        <label>井型预设: <select id="wellTypeSelect"></select></label>
+                    </div>
+                    <div class="control-group">
+                        <label>汲卤深度: <span id="depthValue">50</span> 米</label>
+                        <input type="range" id="depthSlider" min="10" max="150" step="5" value="50">
+                    </div>
+                    <div class="control-group">
+                        <label>竹筒容量: <span id="capacityValue">10</span> 升</label>
+                        <input type="range" id="capacitySlider" min="1" max="30" step="1" value="10">
+                    </div>
+                    <div class="control-group">
+                        <label>提升速度: <span id="speedValue">1.0</span>x</label>
+                        <input type="range" id="speedSlider" min="0.5" max="3" step="0.1" value="1">
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>🔧 工艺与浓度</h3>
+                    <div class="control-group">
+                        <label>汲卤工艺: <select id="techniqueSelect"></select></label>
+                    </div>
+                    <div class="control-group">
+                        <label>卤水浓度: <span id="baseConcValue">15</span>%</label>
+                        <input type="range" id="baseConcSlider" min="5" max="30" step="1" value="15">
+                    </div>
+                    <div class="control-group">
+                        <label>提取效率: <span id="effValue">85</span>%</label>
+                        <input type="range" id="effSlider" min="50" max="100" step="1" value="85">
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>📊 实时数据</h3>
+                    <div class="data-display">
+                        <div class="data-item">
+                            <span class="label">卤水体积:</span>
+                            <span class="value" id="brineVolume">0.00</span>
+                            <span class="unit">L</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">实际浓度:</span>
+                            <span class="value" id="concentration">0.00</span>
+                            <span class="unit">%</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">结晶效率:</span>
+                            <span class="value" id="crystallizationEff">0.00</span>
+                            <span class="unit">%</span>
+                        </div>
+                        <div class="data-item highlight">
+                            <span class="label">产盐量:</span>
+                            <span class="value" id="saltYield">0.00</span>
+                            <span class="unit">kg</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">提升能耗:</span>
+                            <span class="value" id="liftingEnergy">0.00</span>
+                            <span class="unit">kJ</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">蒸发能耗:</span>
+                            <span class="value" id="evaporationEnergy">0.00</span>
+                            <span class="unit">kJ</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">总能耗:</span>
+                            <span class="value" id="energy">0.00</span>
+                            <span class="unit">kJ</span>
+                        </div>
+                        <div class="data-item highlight-alt">
+                            <span class="label">能耗比:</span>
+                            <span class="value" id="energyRatio">0.00</span>
+                            <span class="unit">kJ/kg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>⚡ 能耗分项</h3>
+                    <div class="energy-breakdown">
+                        <div class="breakdown-item">
+                            <span class="bd-label">势能提升</span>
+                            <div class="bd-bar"><div class="bd-fill" id="bdPotential"></div></div>
+                            <span class="bd-value" id="bdPotentialVal">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="bd-label">绳索自重</span>
+                            <div class="bd-bar"><div class="bd-fill bd-rope" id="bdRope"></div></div>
+                            <span class="bd-value" id="bdRopeVal">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="bd-label">井壁摩擦</span>
+                            <div class="bd-bar"><div class="bd-fill bd-friction" id="bdFriction"></div></div>
+                            <span class="bd-value" id="bdFrictionVal">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="bd-label">蒸发结晶</span>
+                            <div class="bd-bar"><div class="bd-fill bd-evap" id="bdEvap"></div></div>
+                            <span class="bd-value" id="bdEvapVal">0</span>
+                        </div>
+                    </div>
+                    <button id="snapshotBtn" class="btn btn-success" style="margin-top:15px">💾 保存产量快照</button>
+                </div>
+            </div>
+
+            <div class="chart-panel">
+                <div class="panel-section">
+                    <h3>� 深度-产量曲线</h3>
+                    <div class="chart-container">
+                        <canvas id="depthYieldChart"></canvas>
+                    </div>
+                    <div class="chart-controls">
+                        <button class="btn btn-info" id="compareBtn" style="margin-top:10px">🔄 对比所有工艺</button>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>� 工艺对比矩阵</h3>
+                    <div class="matrix-container" id="techniqueMatrix">
+                        <p class="empty-text">正在加载工艺数据...</p>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>📝 产量快照</h3>
+                    <div class="snapshot-list" id="snapshotList">
+                        <p class="empty-text">暂无快照记录</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 古代盐井汲卤模拟系统 | 古代盐业框架 v1.0.0</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

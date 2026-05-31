@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1780018627928,
+    "depth": 150,
+    "bamboo_capacity": 30,
+    "brine_volume": 15,
+    "salt_yield": 0.9,
+    "energy_consumption": 122.38,
+    "energy_ratio": 135.98,
+    "timestamp": "2026-05-29T01:37:07.928Z"
+  },
+  {
+    "id": 1780018627925,
+    "depth": 100,
+    "bamboo_capacity": 20,
+    "brine_volume": 18,
+    "salt_yield": 4.32,
+    "energy_consumption": 70.85,
+    "energy_ratio": 16.4,
+    "timestamp": "2026-05-29T01:37:07.925Z"
+  },
+  {
+    "id": 1780018627923,
+    "depth": 30,
+    "bamboo_capacity": 5,
+    "brine_volume": 4.25,
+    "salt_yield": 0.45,
+    "energy_consumption": 3.06,
+    "energy_ratio": 6.8,
+    "timestamp": "2026-05-29T01:37:07.923Z"
+  },
+  {
+    "id": 1780018627913,
+    "depth": 80,
+    "bamboo_capacity": 15,
+    "brine_volume": 13.5,
+    "salt_yield": 2.82,
+    "energy_consumption": 37.73,
+    "energy_ratio": 13.38,
+    "timestamp": "2026-05-29T01:37:07.913Z"
+  },
+  {
+    "id": 1780018166698,
+    "depth": 50,
+    "bamboo_capacity": 10,
+    "brine_volume": 8.5,
+    "salt_yield": 1.4,
+    "energy_consumption": 11.83,
+    "energy_ratio": 8.45,
+    "timestamp": "2026-05-29T01:29:26.698Z"
+  }
+]
